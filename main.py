@@ -15,8 +15,8 @@ from telegram.error import TelegramError
 TOKEN = os.getenv('TOKEN')
 CHANNEL_ID = '@dolar_hezar_tomani' #     
 TIMEZONE = "Asia/Tehran"
-SEND_HOUR = 00
-SEND_MINUTE = 30
+SEND_HOUR = 21
+SEND_MINUTE = 00
 
 # Flask App for Keep-Alive (Render requires a web port to be open)
 server = Flask('')
@@ -118,5 +118,6 @@ if __name__ == "__main__":
         asyncio.run(service.run_forever())
     except (KeyboardInterrupt, SystemExit):
         logger.info("Graceful shutdown initiated.")
+
 
 
