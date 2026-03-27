@@ -13,7 +13,7 @@ from telegram.error import TelegramError
 # --- CONFIGURATION ---
 #         
 TOKEN = os.getenv('TOKEN')
-CHANNEL_ID = '@dolar_hezar_tomani' #     
+CHANNEL_ID = '@tomanlive' #     
 TIMEZONE = "Asia/Tehran"
 SEND_HOUR = 21
 SEND_MINUTE = 00
